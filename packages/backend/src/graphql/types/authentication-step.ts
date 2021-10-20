@@ -9,14 +9,14 @@ const authenticationStepType = new GraphQLObjectType({
     fields: { 
       type: GraphQLList(
         new GraphQLObjectType({
-          name: 'authenticationStepFields',
+          name: 'AuthenticationStepFields',
           fields: {
             name: { type: GraphQLString },
             value: { type: GraphQLString },
             fields: {  
               type: GraphQLList(
                 new GraphQLObjectType({
-                  name: 'twitterAuthenticationStepFields',
+                  name: 'TwitterAuthenticationStepFields',
                   fields: {
                     name: { type: GraphQLString },
                     value: { type: GraphQLString }
