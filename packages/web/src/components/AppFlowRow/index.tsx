@@ -18,7 +18,7 @@ function AppFlowRow(props: AppFlowRowProps) {
   return (
     <>
       <Card sx={{ my: 2 }}>
-        <CardActionArea component={Link} to={URLS.FLOW('dummy')}>
+        <CardActionArea component={Link} to={URLS.FLOW(flow.id)}>
           <CardContent>
             <Box>
               <Typography variant="h6" noWrap>
