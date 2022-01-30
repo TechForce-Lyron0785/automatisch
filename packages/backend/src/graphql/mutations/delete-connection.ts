@@ -3,8 +3,8 @@ import RequestWithCurrentUser from '../../types/express/request-with-current-use
 
 type Params = {
   id: string;
-  data: object;
 };
+
 const deleteConnectionResolver = async (
   params: Params,
   req: RequestWithCurrentUser
