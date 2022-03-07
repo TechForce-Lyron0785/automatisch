@@ -3,7 +3,6 @@ import Context from '../../types/express/context';
 type Params = {
   id: string;
   name: string;
-  active: boolean;
 };
 
 const updateFlow = async (
@@ -20,7 +19,6 @@ const updateFlow = async (
 
   flow = await flow.$query().patchAndFetch({
     name: params.name,
-    active: params.active,
   });
 
   return flow;
