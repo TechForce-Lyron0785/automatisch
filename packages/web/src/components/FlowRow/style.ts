@@ -13,7 +13,7 @@ export const CardContent = styled(MuiCardContent)(({ theme }) => ({
 
 export const Typography = styled(MuiTypography)(() => ({
   display: 'inline-block',
-  width: 500,
+  width: '100%',
   maxWidth: '70%',
 }));
 

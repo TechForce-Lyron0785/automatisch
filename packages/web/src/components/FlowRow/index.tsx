@@ -21,7 +21,7 @@ export default function FlowRow(props: FlowRowProps): React.ReactElement {
       <Card sx={{ mb: 1 }}>
         <CardActionArea>
           <CardContent>
-            <Box>
+            <Box display="flex" flex={1}>
               <Typography variant="h6" noWrap>
                 {flow.name}
               </Typography>
