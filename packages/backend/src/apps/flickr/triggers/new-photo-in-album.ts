@@ -1,4 +1,3 @@
-import { DateTime } from 'luxon';
 import FlickrApi from 'flickr-sdk';
 import { IJSONObject } from '@automatisch/types';
 
