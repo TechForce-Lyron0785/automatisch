@@ -1,4 +1,4 @@
-import template from 'lodash.template';
+import template from 'lodash/template';
 import type { IAuthenticationStepField, IJSONObject } from '@automatisch/types';
 
 const interpolate = /{([\s\S]+?)}/g;
