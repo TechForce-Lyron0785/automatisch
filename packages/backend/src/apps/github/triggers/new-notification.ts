@@ -9,6 +9,7 @@ export default class NewNotification {
   connectionData?: IJSONObject;
   repoOwner?: string;
   repo?: string;
+  hasRepo?: boolean;
   baseOptions = {
     all: true,
     participating: false,
@@ -22,10 +23,6 @@ export default class NewNotification {
     }
 
     assignOwnerAndRepo(this, parameters?.repo as string);
-  }
-
-  get hasRepo() {
-    return this.repoOwner && this.repo;
   }
 
   async listRepoNotifications(options = {}, paginate = false) {
