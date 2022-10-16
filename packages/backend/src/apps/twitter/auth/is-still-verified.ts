@@ -3,8 +3,8 @@ import getCurrentUser from '../common/get-current-user';
 
 const isStillVerified = async ($: IGlobalVariable) => {
   try {
-    await getCurrentUser($);
-    return true;
+    const user = await getCurrentUser($);
+    return !!user;
   } catch (error) {
     return false;
   }
