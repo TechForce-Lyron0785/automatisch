@@ -35,10 +35,6 @@ function BillingAndUsageSettings() {
         <Grid item xs={12} sx={{ mb: 6 }}>
           <UsageDataInformation />
         </Grid>
-
-        <Grid item xs={12} sx={{ mb: 6 }}>
-          <UpgradeFreeTrial />
-        </Grid>
       </Grid>
     </Container>
   );
