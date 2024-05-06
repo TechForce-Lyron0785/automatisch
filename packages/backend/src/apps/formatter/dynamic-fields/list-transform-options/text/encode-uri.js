@@ -4,7 +4,7 @@ const encodeUri = [
     key: 'input',
     type: 'string',
     required: true,
-    description: 'Encode the URI.',
+    description: 'URI to encode',
     variables: true,
   },
 ];
