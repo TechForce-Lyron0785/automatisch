@@ -26,13 +26,15 @@ describe('POST /internal/api/v1/forms/:formId', () => {
       parameters: {
         fields: [
           {
-            key: 'name',
-            type: 'string',
+            fieldName: 'email',
+            fieldKey: 'email',
+            fieldType: 'string',
             required: true,
           },
           {
-            key: 'email',
-            type: 'string',
+            fieldName: 'name',
+            fieldKey: 'name',
+            fieldType: 'string',
             required: true,
           },
         ],
