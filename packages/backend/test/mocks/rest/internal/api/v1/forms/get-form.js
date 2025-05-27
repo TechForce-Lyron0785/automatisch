@@ -1,12 +1,10 @@
-const getFormMock = (flow, formStep) => {
+const getFormMock = (form) => {
   const data = {
-    id: flow.id,
-    name: flow.name,
-    // fields: formStep?.parameters?.fields?.map((field) => ({
-    //   fieldKey: field.fieldKey,
-    //   fieldName: field.fieldName,
-    //   fieldType: field.fieldType,
-    // })),
+    id: form.id,
+    name: form.name,
+    fields: form.fields,
+    createdAt: form.createdAt.getTime(),
+    updatedAt: form.updatedAt.getTime(),
   };
 
   return {
