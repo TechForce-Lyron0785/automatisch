@@ -27,11 +27,7 @@ export default defineAction({
         const doctype = $.step.parameters.doctype;
         const documentName = $.step.parameters.documentName;
         const siteUrl = $.auth.data.site_url;
-        const response = await $.http.get(`${siteUrl}/api/v2/document/${doctype}/${documentName}`, {
-            headers: {
-                Authorization: `token ${$.auth.data.api_key}:${$.auth.data.api_secret}`,
-            },
-        });
+        const response = await $.http.get(`${siteUrl}/api/v2/document/${doctype}/${documentName}`);
 
         $.setActionItem({ raw: response.data });
     },
