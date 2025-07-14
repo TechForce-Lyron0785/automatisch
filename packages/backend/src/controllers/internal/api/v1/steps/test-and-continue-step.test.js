@@ -12,7 +12,7 @@ import { createExecutionStep } from '@/factories/execution-step.js';
 import { createPermission } from '@/factories/permission.js';
 import testAndContinueStepMock from '@/mocks/rest/internal/api/v1/steps/test-and-continue-step.js';
 
-describe('POST /internal/api/v1/steps/:stepId/test', () => {
+describe('POST /internal/api/v1/steps/:stepId/test-and-continue', () => {
   let currentUser, currentUserRole, token;
 
   beforeEach(async () => {
