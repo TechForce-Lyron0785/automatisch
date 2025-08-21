@@ -46,7 +46,7 @@ describe.sequential('Built-in webhook app async with filter', () => {
 
     flow = await createFlow({
       userId: currentUser.id,
-      name: 'Built-in webhook sync test flow',
+      name: 'Built-in webhook async test flow',
     });
 
     webhookAsyncStep = await createStep({
@@ -54,7 +54,7 @@ describe.sequential('Built-in webhook app async with filter', () => {
       type: 'trigger',
       appKey: 'webhook',
       key: 'catchRawWebhook',
-      name: 'Built-in webhook sync test trigger',
+      name: 'Built-in webhook async test trigger',
       parameters: {
         workSynchronously: false,
       },
