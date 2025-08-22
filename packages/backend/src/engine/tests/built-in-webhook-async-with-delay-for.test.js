@@ -26,7 +26,7 @@ import {
   waitFlowWorkerJobs,
 } from '@/test/workers/flow.js';
 
-describe.sequential('Built-in webhook app async with filter', () => {
+describe.sequential('Built-in webhook app async with delay for', () => {
   let currentUser,
     flow,
     webhookAsyncStep,
